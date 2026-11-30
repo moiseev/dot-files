@@ -14,6 +14,7 @@
       with pkgs;
       [
         age
+        age-plugin-yubikey
         bat
         btop
         cloc
