@@ -1,1 +1,0 @@
-../../../.vim/pack/moiseev/start/fzf/shell/key-bindings.fish

@@ -13,3 +13,4 @@ tags
 result
 .idea
 .config/fish/fish_variables
+.config/fish/config.local.fish

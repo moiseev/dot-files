@@ -1,4 +1,3 @@
-function c --wraps=cargo --description 'alias c cargo'
-  cargo $argv
-        
+function c --wraps=cargo --description 'alias c=cargo'
+    cargo $argv
 end
