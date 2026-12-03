@@ -25,6 +25,7 @@
         fd
         fzf
         gh
+        git
         haskellPackages.hell
         jq
         just
