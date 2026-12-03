@@ -232,3 +232,19 @@ if !has('nvim')
     runtime macros/matchit.vim
     packadd! comment
 endif
+
+" Toggle ignoring whitespace changes in diff mode.
+function! s:ToggleDiffIwhite() abort
+  if !&diff
+    return
+  endif
+  if index(split(&diffopt, ','), 'iwhite') >= 0
+    set diffopt-=iwhite
+  else
+    set diffopt+=iwhite
+  endif
+  diffupdate
+  echo index(split(&diffopt, ','), 'iwhite') >= 0
+        \ ? 'diff: ignoring whitespace' : 'diff: showing whitespace'
+endfunction
+nnoremap <silent> <leader>wd :call <SID>ToggleDiffIwhite()<CR>
