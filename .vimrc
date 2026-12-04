@@ -57,6 +57,9 @@ set bg=dark
 if &diff
     colo gruvbox
     let g:gruvbox_contrast_dark='light'
+    " vim-markdown resets 'foldmethod' to its own on CursorHold, which closes
+    " the diff folds once the cursor rests for a few seconds.
+    let g:vim_markdown_folding_disabled = 1
 else
     colo solarized8
 endif
