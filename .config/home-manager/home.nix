@@ -73,6 +73,7 @@
 
   imports = [
     ./modules/hammerspoon
+    ./modules/rex
     ./modules/wezterm
   ];
 
