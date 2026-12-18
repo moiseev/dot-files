@@ -72,6 +72,7 @@
   };
 
   imports = [
+    ./modules/gpg
     ./modules/hammerspoon
     ./modules/rex
     ./modules/wezterm
